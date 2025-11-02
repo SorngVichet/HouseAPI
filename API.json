@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Beautiful 3-bedroom house in Phnom Penh",
+    "description": "Spacious modern home with large garden and parking space.",
+    "price": 120000,
+    "currency": "USD",
+    "location": {
+      "province": "Phnom Penh",
+      "district": "Chamkarmon",
+      "address": "Street 123, Boeung Keng Kang 1"
+    },
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": {
+      "land_size": 150,
+      "unit": "sqm"
+    },
+    "images": [
+      "https://example.com/house1.jpg",
+      "https://example.com/house2.jpg"
+    ],
+    "property_type": "House",
+    "status": "for sale",
+    "owner": {
+      "name": "Sok Vanna",
+      "phone": "+85512345678",
+      "email": "owner@example.com"
+    },
+    "posted_date": "2025-11-02",
+    "features": ["Garage", "Balcony", "Garden", "Air conditioning"],
+    "map": {
+      "latitude": 11.5564,
+      "longitude": 104.9282
+    }
+  }
+]
