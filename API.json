@@ -1,37 +1,182 @@
 [
   {
     "id": 1,
-    "title": "Beautiful 3-bedroom house in Phnom Penh",
+    "title": "7Bedroom Quence Villa",
     "description": "Spacious modern home with large garden and parking space.",
-    "price": 120000,
-    "currency": "USD",
+    "price": 10000,
     "location": {
       "province": "Phnom Penh",
-      "district": "Chamkarmon",
-      "address": "Street 123, Boeung Keng Kang 1"
+      "district": "Chamkarmon"
     },
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "area": {
-      "land_size": 150,
-      "unit": "sqm"
+
+    "houseimge": "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337192560531-b.jpg",
+    "pathofhouseimages": {
+      "bedroom": {
+        "num": 7,
+        "img": [
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337241974178-l.jpg",
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337251688734-m.jpg",
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337238120273-n.jpg"
+        ]
+      },
+      "livingroom": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337125185977-c.jpg",
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337148613013-d.jpg",
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337262309655-k.jpg"
+        ]
+      },
+      "bathroom": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337269558367-s.jpg"
+        ]
+      },
+      "pool": {
+        "num": 0,
+        "img": []
+      },
+      "ketchen": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337220693795-i.jpg",
+          "https://images.khmer24.co/25-07-10/7-bedrooms-queen-villa-for-rent-in-borey-peng-huoth-beoung-snor-1119699175214337163956725-h.jpg"
+        ]
+      }
     },
-    "images": [
-      "https://example.com/house1.jpg",
-      "https://example.com/house2.jpg"
-    ],
-    "property_type": "House",
-    "status": "for sale",
+    "area": 700,
+    "type": "Villa",
+    "status": "for rant",
     "owner": {
       "name": "Sok Vanna",
       "phone": "+85512345678",
-      "email": "owner@example.com"
+      "email": "vannasok29@gmail.com"
     },
     "posted_date": "2025-11-02",
-    "features": ["Garage", "Balcony", "Garden", "Air conditioning"],
-    "map": {
-      "latitude": 11.5564,
-      "longitude": 104.9282
-    }
+    "features": ["Garage", "Balcony", "Garden", "Air conditioning"]
+  },
+  {
+    "id": 2,
+    "title": "4-Bedroom Twin Villa",
+    "description": "Beautifull and Comfortable Villa",
+    "price": 2000,
+    "location": {
+      "province": "Phnom Penh",
+      "district": "Chbar Aampov"
+    },
+
+    "houseimge": "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798550244501-b.jpg",
+    "pathofhouseimages": {
+      "bedroom": {
+        "num": 4,
+        "img": [
+          "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798634411172-h.jpg",
+          "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798653095519-i.jpg",
+          "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798695278815-j.jpg"
+        ]
+      },
+      "livingroom": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798646405543-c.jpg"
+        ]
+      },
+      "bathroom": {
+        "num": 5,
+        "img": [
+          "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798666131641-g.jpg"
+        ]
+      },
+      "pool": {
+        "num": 0,
+        "img": []
+      },
+      "ketchen": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-10-29/-ud83c-udfe1-4-bedroom-twin-villa-for-rent-borey-penghout-boeng-snor-397539176171798633367266-d.jpg"
+        ]
+      }
+    },
+    "area": 600,
+    "type": "Villa",
+    "status": "for rant",
+    "owner": {
+      "name": "Sok Chea",
+      "phone": "+85581981012",
+      "email": "cheasok007@gmail.com"
+    },
+
+    "posted_date": "2025-11-02",
+    "features": [
+      "4 bedrooms",
+      "5 bathroom",
+      "living room",
+      "ketchen",
+      "balcony",
+      "fully furnished"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "4-Bedroom Villa in Siem Reap",
+    "description": "Special and Mordern Villa in Province",
+    "price": 1500,
+    "location": {
+      "province": "Siem Reap",
+      "district": "Svay Dangkum"
+    },
+
+    "houseimge": "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180743737690-b.jpg",
+    "pathofhouseimages": {
+      "bedroom": {
+        "num": 4,
+        "img": [
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180829373223-l.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180843388225-m.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180854025257-n.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180887791496-o.jpg"
+        ]
+      },
+      "livingroom": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180872583183-h.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180856521726-i.jpg"
+        ]
+      },
+      "bathroom": {
+        "num": 4,
+        "img": [
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180916621961-s.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180975878756-v.jpg"
+        ]
+      },
+      "pool": {
+        "num": 1,
+        "img": [
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180839062194-f.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180839062194-f.jpg"
+        ]
+      },
+      "ketchen": {
+        "num": 2,
+        "img": [
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180874378115-j.jpg",
+          "https://images.khmer24.co/25-10-16/dabest-4-bedroom-villa-for-rent-in-siem-reap-svay-dangkum-325711176058180812149687-k.jpg"
+        ]
+      }
+    },
+    "area": 500,
+    "type": "Villa",
+    "status": "for rant",
+    "owner": {
+      "name": "Sok Dara",
+      "phone": "+85512284757",
+      "email": "darasok08@gmail.com"
+    },
+    "posted_date": "2025-11-02",
+    "features": ["Swimming pool", "Balcony", "Garden", "Fresh Envirronment"]
   }
 ]
